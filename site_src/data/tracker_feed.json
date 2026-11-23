@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-17",
+ "updated": "2026-11-23",
  "streams": {
   "amazon": [
    {
@@ -23,6 +23,12 @@
   ],
   "monsoon": [
    {
+    "title": "Decoding Indian summer monsoon rainfall through time: a dynamic perspective",
+    "date": "2026-11-20",
+    "venue": "Climate Dynamics",
+    "url": "https://doi.org/10.1007/s00382-026-08453-0"
+   },
+   {
     "title": "Non-stationary oceanic teleconnections and their hierarchical influence on Indian summer monsoon rainfall since the last glacial maximum: insights from the TraCE−21 ka-II transient simulation",
     "date": "2026-11-04",
     "venue": "Climate Dynamics",
@@ -33,12 +39,6 @@
     "date": "2026-10-26",
     "venue": "Journal of Earth System Science",
     "url": "https://doi.org/10.1007/s12040-026-02999-7"
-   },
-   {
-    "title": "Observational constraints on global climate projections: An original method applied to changes in Indian summer monsoon rainfall",
-    "date": "2026-10-26",
-    "venue": "Journal of Climate",
-    "url": "https://doi.org/10.1175/jcli-d-26-0153.1"
    }
   ],
   "glaciers": [
@@ -69,16 +69,16 @@
     "url": "https://doi.org/10.37229/fee.v1i1.005"
    },
    {
+    "title": "Modelling land sensitivity to degradation and desertification in Europe using an improved MEDALUS model",
+    "date": "2026-11-01",
+    "venue": "International Soil and Water Conservation Research",
+    "url": "https://doi.org/10.1016/j.iswcr.2026.100749"
+   },
+   {
     "title": "Geospatial analysis of land degradation and desertification in the semi-arid Shabelle River Basin, Somalia",
     "date": "2026-10-14",
     "venue": "Geocarto International",
     "url": "https://doi.org/10.1080/10106049.2026.2746835"
-   },
-   {
-    "title": "Spatiotemporal dynamics of land degradation and desertification in a semi-arid region: a cloud-based remote sensing fusion approach for sustainable land management",
-    "date": "2026-10-01",
-    "venue": "Advances in Space Research",
-    "url": "https://doi.org/10.1016/j.asr.2026.09.088"
    }
   ],
   "drought": [

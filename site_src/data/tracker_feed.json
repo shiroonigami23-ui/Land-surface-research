@@ -1,124 +1,48 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "streams": {
   "amazon": [
    {
-    "title": "Amazon Deforestation and Land Use Emissions: Annual Relationships with Hydroclimate and Agricultural Value Added",
-    "date": "2026-11-01",
-    "venue": "Earth",
-    "url": "https://doi.org/10.3390/earth7060179"
+    "title": "Hybrid Human–AI Model Fusion for Deforestation Detection in the Brazilian Legal Amazon",
+    "date": "2026-11-21",
+    "venue": "Remote Sensing",
+    "url": "https://doi.org/10.3390/rs18234015"
    },
    {
-    "title": "Development of a Satellite Imagery Dataset Based on KOMPSAT-3 and Sentinel-2 for Amazon Deforestation Monitoring",
-    "date": "2026-09-04",
-    "venue": "GEO DATA",
-    "url": "https://doi.org/10.22761/gd.2026.0015"
+    "title": "Deforestation in the Legal Amazon and the Tocantins-Araguaia River Basin and the Loss of Ecosystem Services: An Analysis of the 2020–2025 Period",
+    "date": "2026-11-21",
+    "venue": "Journal of Social Science and Human Research Studies",
+    "url": "https://doi.org/10.65150/ep-jsshrs/v2e11/2026-24"
    },
    {
-    "title": "NDVI-Augmented DeepLabV3+ with Dual-Level Attention for Amazon Deforestation Segmentation",
-    "date": "2026-08-20",
-    "venue": "European Journal of Prosthodontics and Restorative Dentistry",
-    "url": "https://doi.org/10.1922/ejprd.v34i13s.2212"
-   }
-  ],
-  "monsoon": [
-   {
-    "title": "Decoding Indian summer monsoon rainfall through time: a dynamic perspective",
+    "title": "Temporal trends and statistical relationships between deforestation and burned area in the Peruvian Amazon (2013–2024)",
     "date": "2026-11-20",
-    "venue": "Climate Dynamics",
-    "url": "https://doi.org/10.1007/s00382-026-08453-0"
-   },
-   {
-    "title": "Non-stationary oceanic teleconnections and their hierarchical influence on Indian summer monsoon rainfall since the last glacial maximum: insights from the TraCE−21 ka-II transient simulation",
-    "date": "2026-11-04",
-    "venue": "Climate Dynamics",
-    "url": "https://doi.org/10.1007/s00382-026-08435-2"
-   },
-   {
-    "title": "Differential Indo-Pacific SST warming and its dynamical control on monsoon depression genesis and Indian summer monsoon rainfall",
-    "date": "2026-10-26",
-    "venue": "Journal of Earth System Science",
-    "url": "https://doi.org/10.1007/s12040-026-02999-7"
+    "venue": "Environmental Monitoring and Assessment",
+    "url": "https://doi.org/10.1007/s10661-026-16183-3"
    }
   ],
-  "glaciers": [
-   {
-    "title": "Global-scale variability of glacier velocity and mass loss across terminus environments",
-    "date": "2026-10-23",
-    "venue": "Nature Communications",
-    "url": "https://doi.org/10.1038/s41467-026-78654-y"
-   },
-   {
-    "title": "Reduced glacier mass loss rates on the southern Tibetan Plateau during a global warming hiatus",
-    "date": "2026-04-08",
-    "venue": "Global and Planetary Change",
-    "url": "https://doi.org/10.1016/j.gloplacha.2026.105476"
-   },
-   {
-    "title": "Accelerated Glacier Mass Loss in Alaska Since 2012 and Its Contribution to Global Sea Level Rise",
-    "date": "2025-12-30",
-    "venue": "Korean Science Education Society for the Gifted",
-    "url": "https://doi.org/10.29306/jseg.2025.17.3.546"
-   }
-  ],
-  "unccd": [
-   {
-    "title": "Desertification and Land Degradation in North Africa and the Middle East: Evidence, Drivers and Pathways to Restoration",
-    "date": "2026-11-07",
-    "venue": "The Future of Earth & Environment",
-    "url": "https://doi.org/10.37229/fee.v1i1.005"
-   },
-   {
-    "title": "Modelling land sensitivity to degradation and desertification in Europe using an improved MEDALUS model",
-    "date": "2026-11-01",
-    "venue": "International Soil and Water Conservation Research",
-    "url": "https://doi.org/10.1016/j.iswcr.2026.100749"
-   },
-   {
-    "title": "Geospatial analysis of land degradation and desertification in the semi-arid Shabelle River Basin, Somalia",
-    "date": "2026-10-14",
-    "venue": "Geocarto International",
-    "url": "https://doi.org/10.1080/10106049.2026.2746835"
-   }
-  ],
-  "drought": [
-   {
-    "title": "Drought Impacts and Recovery Across Agricultural Regions: Evidence on Farm Economic Returns to Labour From a Synthetic Control Analysis",
-    "date": "2026-11-14",
-    "venue": "Journal of Agricultural Economics",
-    "url": "https://doi.org/10.1111/1477-9552.70096"
-   },
-   {
-    "title": "Climate-induced drought and its impact on economic pressures and psychological distress among farmers in southern Khyber Pakhtunkhwa, Pakistan",
-    "date": "2026-10-05",
-    "venue": "Climate Risk Management",
-    "url": "https://doi.org/10.1016/j.crm.2026.100891"
-   },
-   {
-    "title": "Economic Impacts of Climate Change on Agriculture: Evidence from Drought-Prone Districts of Karnataka",
-    "date": "2026-08-01",
-    "venue": "INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT",
-    "url": "https://doi.org/10.55041/ijsrem66776"
-   }
-  ],
+  "monsoon": [],
+  "glaciers": [],
+  "unccd": [],
+  "drought": [],
   "soil": [
    {
-    "title": "Integrating Soil Organic Carbon, Erosion and Land Productivity Dynamics as Composite Soil Health Indicators Under Semiarid Conditions: A Diagnostic Approach Within the Land Degradation Neutrality Framework",
-    "date": "2026-10-01",
-    "venue": "Soil Use and Management",
-    "url": "https://doi.org/10.1111/sum.70313"
+    "title": "Impact of biogas slurry on soil health, organic carbon, soil acidification, and soybean yield in Northeast China’s black soils",
+    "date": "2026-04-29",
+    "venue": "Frontiers in Microbiology",
+    "url": "https://doi.org/10.3389/fmicb.2026.1805527"
    },
    {
-    "title": "Long-term storage of air-dried samples compromises water-extractable organic carbon as a soil health indicator",
-    "date": "2026-09-23",
-    "venue": "SOIL",
-    "url": "https://doi.org/10.5194/soil-12-937-2026"
+    "title": "BhuMangal: Microbial Replenishment Technique for Improving Soil Health (Organic Carbon) Using Local Resources",
+    "date": "2025-09-01",
+    "venue": "Acta Scientific Agriculture",
+    "url": "https://doi.org/10.31080/asag.2025.09.1494"
    },
    {
-    "title": "Synergistic effects of enterprise diversification and organic management on productivity, carbon balance, energy use, and soil health in integrated farming systems",
-    "date": "2026-08-01",
-    "venue": "Journal of Agriculture and Food Research",
-    "url": "https://doi.org/10.1016/j.jafr.2026.103217"
+    "title": "Comparative Environmental Impacts of Chemical, Organic, and Integrated Fertilizer Use on Soil Quality, Water Resources, Greenhouse Gas Emissions, and Crop Productivity",
+    "date": "2025-06-30",
+    "venue": "Aboud Journal of engineering and applied sciences",
+    "url": "https://doi.org/10.53982/ajeas.2025.0301.06-j"
    }
   ]
  }
